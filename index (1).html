@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarati Suryavanshi — Portfolio</title>
+
+  <!-- Google Fonts: Playfair Display (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Our stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       Fixed at top. Contains name/brand and anchor links.
+  ============================================================ -->
+  <nav>
+    <!-- Brand: click takes user back to top -->
+    <a href="#home" class="nav-brand">Aarati <span>S.</span></a>
+
+    <!-- Desktop navigation links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#ieee">IEEE</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger button — only visible on mobile -->
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO SECTION
+       Full-screen intro with photo and name.
+  ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+
+      <!-- Profile Photo -->
+      <!-- HOW TO ADD YOUR PHOTO:
+           Replace the <div class="photo-placeholder">...</div> block inside
+           .photo-frame with: <img src="your-photo.jpg" alt="Aarati Suryavanshi" />
+           Make sure your photo file is in the same folder as index.html. -->
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <div class="photo-placeholder">
+            <!-- Simple person icon as placeholder -->
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+            <p>Add your<br/>photo here</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Text -->
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Aarati Suryavanshi</h1>
+        <p class="hero-role">CSE Student &nbsp;·&nbsp; IEEE SIGHT Secretary</p>
+        <p class="hero-college">Basaveshwar Engineering College, Bagalkot &nbsp;·&nbsp; 2nd Year</p>
+
+        <!-- Buttons that scroll to sections -->
+        <div class="hero-cta">
+          <a href="#about" class="btn btn-primary">Learn About Me</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT ME SECTION
+  ============================================================ -->
+  <section id="about">
+    <div class="section-inner">
+
+      <p class="section-label">Introduction</p>
+      <h2 class="section-title">About Me</h2>
+      <div class="section-divider"></div>
+
+      <div class="about-text fade-up">
+        <p>
+          I am a 2nd Year Computer Science Engineering student at Basaveshwar Engineering College, Bagalkot.
+          I am passionate about learning new technologies and building strong programming skills.
+          My interests include C programming, Java, and Linux/Unix systems.
+        </p>
+        <p>
+          I currently serve as the IEEE SIGHT Student Branch Secretary and also work as an IEEE volunteer.
+          I actively participate in technical and community activities organized through IEEE.
+          I enjoy improving my leadership, communication, and problem-solving skills while collaborating
+          with others in the technology community.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       EDUCATION SECTION
+  ============================================================ -->
+  <section id="education">
+    <div class="section-inner">
+
+      <p class="section-label">Academic Background</p>
+      <h2 class="section-title">Education</h2>
+      <div class="section-divider"></div>
+
+      <!-- Card grid — add more cards if needed -->
+      <div class="card-grid">
+
+        <div class="card fade-up">
+          <!-- Book icon -->
+          <div class="card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+          </div>
+          <p class="card-sub">2023 – Present</p>
+          <h3>Basaveshwar Engineering College, Bagalkot</h3>
+          <p>Bachelor of Engineering in Computer Science</p>
+          <!-- Tag shows current status -->
+          <span class="tag">Currently: 2nd Year</span>
+        </div>
+
+      </div><!-- /card-grid -->
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       IEEE & LEADERSHIP SECTION
+  ============================================================ -->
+  <section id="ieee">
+    <div class="section-inner">
+
+      <p class="section-label">Volunteering & Leadership</p>
+      <h2 class="section-title">IEEE &amp; Leadership</h2>
+      <div class="section-divider"></div>
+
+      <div class="card-grid">
+
+        <!-- Role 1: Secretary -->
+        <div class="card fade-up">
+          <div class="card-icon">
+            <!-- Award / star icon -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <p class="card-sub">Leadership Role</p>
+          <h3>IEEE SIGHT Student Branch Secretary</h3>
+          <p>
+            Actively involved in student initiatives, technical events, and community-focused IEEE activities
+            that bridge technology with social impact.
+          </p>
+        </div>
+
+        <!-- Role 2: Volunteer -->
+        <div class="card fade-up">
+          <div class="card-icon">
+            <!-- Users / people icon -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <p class="card-sub">Volunteer</p>
+          <h3>IEEE Volunteer</h3>
+          <p>
+            Collaborating with peers and professionals on technical and community activities.
+            Developing leadership, communication, and problem-solving skills through real-world engagement.
+          </p>
+        </div>
+
+      </div><!-- /card-grid -->
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SKILLS SECTION
+  ============================================================ -->
+  <section id="skills">
+    <div class="section-inner">
+
+      <p class="section-label">What I Know</p>
+      <h2 class="section-title">Skills</h2>
+      <div class="section-divider"></div>
+
+      <div class="skills-grid fade-up">
+
+        <!-- Technical skills label -->
+        <p class="skill-category">Technical Skills</p>
+
+        <!-- Each pill = one skill. Add or remove as needed. -->
+        <div class="skill-pill">
+          <span class="skill-dot"></span>
+          C Programming
+        </div>
+
+        <div class="skill-pill">
+          <span class="skill-dot"></span>
+          Java
+        </div>
+
+        <div class="skill-pill">
+          <span class="skill-dot"></span>
+          Linux / Unix
+        </div>
+
+        <!-- Soft skills label -->
+        <p class="skill-category">Soft Skills</p>
+
+        <div class="skill-pill soft">
+          <span class="skill-dot"></span>
+          Communication
+        </div>
+
+        <div class="skill-pill soft">
+          <span class="skill-dot"></span>
+          Leadership
+        </div>
+
+        <div class="skill-pill soft">
+          <span class="skill-dot"></span>
+          Problem-Solving
+        </div>
+
+        <div class="skill-pill soft">
+          <span class="skill-dot"></span>
+          Collaboration
+        </div>
+
+      </div><!-- /skills-grid -->
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section id="contact">
+    <div class="section-inner">
+
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Contact</h2>
+      <div class="section-divider"></div>
+
+      <div class="contact-grid">
+
+        <!-- Email card — clicking opens email client -->
+        <a href="mailto:archanasuryvanshi2@gmail.com" class="contact-card fade-up">
+          <div class="contact-icon">
+            <!-- Envelope icon -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <p class="label">Email</p>
+            <p class="value">archanasuryvanshi2@gmail.com</p>
+          </div>
+        </a>
+
+        <!-- LinkedIn card — clicking opens LinkedIn -->
+        <a href="https://www.linkedin.com/in/aarati-suryavanshi-a550b7334"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-card fade-up">
+          <div class="contact-icon">
+            <!-- LinkedIn icon -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <p class="label">LinkedIn</p>
+            <p class="value">aarati-suryavanshi</p>
+          </div>
+        </a>
+
+      </div><!-- /contact-grid -->
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <p>
+      <strong>Aarati Suryavanshi</strong>
+      <span class="footer-divider">|</span>
+      CSE Student, Basaveshwar Engineering College
+      <span class="footer-divider">|</span>
+      &copy; 2025
+    </p>
+  </footer>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+       Handles: mobile menu toggle + scroll animations
+  ============================================================ -->
+  <script>
+    /* ── Mobile Navigation Toggle ────────────────────────────────
+       Clicking the hamburger button shows/hides the nav links.
+       The CSS class .open makes the menu visible (see style.css).
+    ──────────────────────────────────────────────────────────── */
+    const navToggle = document.getElementById('navToggle');
+    const navLinks  = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');  // show or hide the menu
+    });
+
+    // Close mobile menu when any nav link is clicked
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+      });
+    });
+
+
+    /* ── Scroll Fade-Up Animation ─────────────────────────────────
+       We use the IntersectionObserver API to watch for elements
+       with the class .fade-up. When they scroll into view,
+       we add .visible which triggers the CSS transition.
+    ──────────────────────────────────────────────────────────── */
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            // Stop observing once animated — no need to repeat
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.12,      // trigger when 12% of element is visible
+        rootMargin: '0px 0px -40px 0px'  // slight offset from bottom
+      }
+    );
+
+    // Attach observer to every .fade-up element on the page
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
